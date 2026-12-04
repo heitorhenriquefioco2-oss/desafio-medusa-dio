@@ -1,12 +1,10 @@
 # Desafio de Segurança Cibernética - DIO
 
 ## Objetivo
-- Compreender ataques de força bruta em diferentes serviços (FTP, Web, SMB);
-- Utilizar o Kali Linux e o Medusa para auditoria de segurança em ambiente controlado;
-- Documentar processos técnicos de forma clara e estruturada;
-- Reconhecer vulnerabilidades comuns e propor medidas de mitigação;
-- Utilizar o GitHub como portfólio técnico para compartilhar documentação e evidências.
 
+-Configurar o ambiente: duas VMs (Kali Linux e Metasploitable 2) no VirtualBox, com rede interna (host-only).
+-Executar ataques simulados: força bruta em FTP, automação de tentativas em formulário web (DVWA) e password spraying em SMB com enumeração de usuários.
+-Documentar os testes: wordlists simples, comandos utilizados, validação de acessos e recomendações de mitigação.
 
  ## Ferramentas utilizadas
   Para a execução do desafio, fiz o uso apenas do enum4linux e nmap para a enumeração do ambiente, Medusa, Hydra, e o VirtualBox junto ao Kali e ao Metasploitable 2
