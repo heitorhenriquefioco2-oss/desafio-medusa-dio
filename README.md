@@ -29,6 +29,7 @@
 
   
   ## Wordlists
+
 	Como esse é um ambiente controlado, criei apenas 2 wordlists com usuários e senhas que eventualmente vão ter a autenticação aprovada em todos os testes. [Usuários](wordlists/usuarios.txt); [Senhas](wordlists/senhas.txt)
   
   ## Bruteforce FTP
