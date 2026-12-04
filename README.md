@@ -22,7 +22,7 @@
   O comando para enumeração neste caso foi:
   enum4linux -a 192.168.56.101 | tee saida_enumeração.txt
 
-  Para identificar que dentro do ambiente temos o SSH(porta 22), FTP (porta 21), uma página WEB(porta 80) que no nosso caso, está rodando o DVWA e o Samba (portas 139 e 445) fiz o uso do nmap e novamente, a título de curiosidade registrei a saida no arquivo [saida_enumeração_serviços.txt](resultados/saida_enumeração_serviços.txt)
+  Para identificar que dentro do ambiente temos os serviços SSH(porta 22), FTP (porta 21), uma página WEB(porta 80) que no nosso caso, está rodando o DVWA e o Samba (portas 139 e 445) fiz o uso do nmap e novamente, a título de curiosidade registrei a saida no arquivo [saida_enumeração_serviços.txt](resultados/saida_enumeração_serviços.txt)
   
    O comando para enumeração neste caso foi:   
    nmap -sV -p 21,22,80,139,445 192.168.56.101 | tee saida_enumeração_serviços.txt
