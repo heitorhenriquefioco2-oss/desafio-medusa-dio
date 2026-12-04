@@ -62,7 +62,13 @@ O comando utilizado foi:
 	medusa -h 192.168.56.101 -U usuarios.txt -P senhas.txt -M smbnt -t 2 -T 50 | tee resultado_smb.txt
 	
 Como podemos observar, neste caso o user é msfadmin e a senha msfadmin
-	
+
+ ## Recomendações
+
+Há várias maneiras de se proteger desse tipo de ataque. Como desenvolvedor eu me certificaria de estar todos os serviços atualizados e com a necessidade de alguma interação humana para completar o login, como por exemplo, um CAPTCHA junto a senhas que eventualmente expiram.
+
+Quanto ao usuário, creio que as melhores recomendações sejam sempre optar pela autenticação de dois fatores e utilizar senhas complexas e com padrões imprevisiveis para cada serviço, visto que constantemente temos bancos de dados vazados na internet (gosto de utilizar o site haveibeenpwned.com para esse tipo de consulta)
+
  ## Finalização
 
 A realização deste desafio permitiu consolidar meus conhecimentos sobre enumeração de serviços, auditoria de autenticação e identificação de vulnerabilidades principalmente relacionadas ao uso de credenciais fracas ou previsíveis.
