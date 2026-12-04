@@ -65,7 +65,7 @@ Como podemos observar, neste caso o user é msfadmin e a senha msfadmin
 
 Há várias maneiras de se proteger desse tipo de ataque. Como desenvolvedor eu me certificaria de estar todos os serviços atualizados e com a necessidade de alguma interação humana para completar o login, como por exemplo, um CAPTCHA junto a senhas que eventualmente expiram.
 
-Quanto ao usuário, creio que as melhores recomendações sejam sempre optar pela autenticação de dois fatores e utilizar senhas complexas e com padrões imprevisiveis para cada serviço, visto que constantemente temos bancos de dados vazados na internet (gosto de utilizar o site [haveibeenpwned.com](haveibeenpwned.com) para esse tipo de consulta)
+Quanto ao usuário, creio que as melhores recomendações sejam sempre optar pela autenticação de dois fatores e utilizar senhas complexas e com padrões imprevisiveis para cada serviço, visto que constantemente temos bancos de dados vazados na internet (gosto de utilizar o site [haveibeenpwned](haveibeenpwned.com) para esse tipo de consulta)
 
  ## Finalização
 
