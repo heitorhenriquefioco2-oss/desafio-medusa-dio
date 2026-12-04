@@ -63,4 +63,4 @@ Como esse é um ambiente controlado, criei apenas 2 wordlists com usuários e se
 
 A realização deste desafio permitiu consolidar meus conhecimentos sobre enumeração de serviços, auditoria de autenticação e identificação de vulnerabilidades principalmente relacionadas ao uso de credenciais fracas ou previsíveis.
 	
-Como mencionado anteriormente, é de extrema importância adicionar que esse teste foi feito em um ambiente controlado e propositalmente vulnerável.
+Como mencionado anteriormente, é de extrema importância reforçar que esse teste foi feito em um ambiente controlado e propositalmente vulnerável.
