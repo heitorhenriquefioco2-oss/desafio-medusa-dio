@@ -8,14 +8,14 @@
 - Utilizar o GitHub como portfólio técnico para compartilhar documentação e evidências.
 
 
+ ## Ferramentas utilizadas
+  Para a execução do desafio, fiz o uso apenas do enum4linux e nmap para a enumeração do ambiente, Medusa, Hydra, e o VirtualBox junto ao Kali e ao Metasploitable 2
+  
 ## Criação do ambiente
  Para criar o ambiente na minha máquina, eu usei um kali linux rodando em uma máquina virtual (que por sinal tem uma versão pré configurada para este cenário muito útil) junto a uma outra instância rodando um ambiente metasploitable. Para que todos os testes possam ser devidamente realizados me certifiquei de usar a mesma rede nas duas instâncias que no caso do virtualbox é só manter a opção "Host-only adapter" em ambas as instâncias.
  Como essa parte é apenas a configuração do ambiente, não vou me aprofundar muito, apenas deixar algumas das partes que eu considero essenciais para a execução em ambas as instâncias.
 [Capturas de tela do ambiente](images/ambiente/)
- 
- ## Ferramentas utilizadas
-  Para a execução do desafio, fiz o uso apenas do enum4linux e nmap para a enumeração do ambiente, Medusa, Hydra, e o VirtualBox junto ao Kali e ao Metasploitable 2
-  
+
  ## Enumeração
   Após obter o ip do ambiente alvo com um simples "ifconfig", utilizei o enum4linux para enumeração dos usuários no ambiente e a título de curiosidade, registrei todo o resultado no arquivo [saida_enumeração.txt](resultados/saida_enumeração.txt)
   
