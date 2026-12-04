@@ -29,7 +29,7 @@
 
   
   ## Wordlists
-Como esse é um ambiente controlado, criei apenas 2 wordlists com usuários e senhas que eventualmente vão ter a autenticação aprovada em todos os testes. [Usuários](wordlists/usuarios.txt e [Senhas](wordlists/senhas.txt)
+Como esse é um ambiente controlado, criei apenas 2 wordlists com usuários e senhas que eventualmente vão ter a autenticação aprovada em todos os testes. [Usuários](wordlists/usuarios.txt) e [Senhas](wordlists/senhas.txt)
   
   ## Bruteforce FTP
    Com todas essas informações coletadas, finalmente podemos dei continuidade ao ataque e como de costume, registrei todo o resultado no arquivo [resultado_ftp](resultados/resultado_ftp.txt).
