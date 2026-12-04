@@ -2,12 +2,10 @@
 
 ## Objetivo
 
--Configurar o ambiente: duas VMs (Kali Linux e Metasploitable 2) no VirtualBox, com rede interna (host-only).
-
--Executar ataques simulados: força bruta em FTP, automação de tentativas em formulário web (DVWA) e password spraying em SMB com enumeração de usuários.
-
--Documentar os testes: wordlists simples, comandos utilizados, validação de acessos e recomendações de mitigação.
-
+- Configurar o ambiente
+- Executar ataques simulados
+- Documentar os testes
+  
  ## Ferramentas utilizadas
   Para a execução do desafio, fiz o uso apenas do enum4linux e nmap para a enumeração do ambiente, Medusa, Hydra, e o VirtualBox junto ao Kali e ao Metasploitable 2
   
