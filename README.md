@@ -58,10 +58,8 @@
 	medusa -h 192.168.56.101 -U usuarios.txt -P senhas.txt -M smbnt -t 2 -T 50 | tee resultado_smb.txt
 	
 	Como podemos observar, neste caso o user é msfadmin e a senha msfadmin
-	 
-	 
-	 
-## Finalização
+	
+ ## Finalização
 	A realização deste desafio permitiu consolidar meus conhecimentos sobre enumeração de serviços, auditoria de autenticação e identificação de vulnerabilidades principalmente relacionadas ao uso de credenciais fracas ou previsíveis.
 	
 	Como mencionado anteriormente, é de extrema importância adicionar que esse teste foi feito em um ambiente controlado e propositalmente vulnerável.
